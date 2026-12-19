@@ -122,7 +122,10 @@ async function sendCode() {
     });
     hideFormError(qs("#form-error"));
     toast(t("register.code_sent"), "success");
-    if (emailCaptcha) emailCaptcha.reset();
+    // Deliberately keep the widget in its verified state: resetting it right
+    // after a successful send looks like the user has to solve it again.
+    // The token is single-use, so a later "resend" starts with a fresh one
+    // only after the server rejects the stale token (the catch below resets).
     setBusy(button, false);
     startCooldown(result.cooldown || 0);
   } catch (error) {

@@ -6,12 +6,12 @@
 
 自托管的 OIDC / OAuth2.0 统一身份认证平台
 
-<a href="https://github.com/gongzihanyoyo/LynkAuth/blob/main/LICENSE"><img src="https://img.shields.io/github/license/gongzihanyoyo/LynkAuth" alt="MIT License" /></a>
-<a href="https://github.com/gongzihanyoyo/LynkAuth/releases"><img src="https://img.shields.io/github/release/gongzihanyoyo/LynkAuth" alt="Latest" /></a>
+<a href="https://github.com/Jitaimei-Studio/LynkAuth/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Jitaimei-Studio/LynkAuth" alt="MIT License" /></a>
+<a href="https://github.com/Jitaimei-Studio/LynkAuth/releases"><img src="https://img.shields.io/github/release/Jitaimei-Studio/LynkAuth" alt="Latest" /></a>
 
 by [**Jitaimei Studio**](https://www.jitaimei.top)
 
-[English](https://github.com/gongzihanyoyo/LynkAuth/blob/main/README.md) | **简体中文**
+[English](https://github.com/Jitaimei-Studio/LynkAuth/blob/main/README.md) | **简体中文**
 
 </div>
 
@@ -77,7 +77,7 @@ services:
 
 ```bash
 # 下载源代码
-git clone https://github.com/gongzihanyoyo/LynkAuth
+git clone https://github.com/Jitaimei-Studio/LynkAuth
 
 # (可选) 创建并进入一个虚拟环境
 python -m venv .venv
@@ -101,7 +101,7 @@ Comming Soon
 
 ## 许可证
 
-[MIT License](https://github.com/gongzihanyoyo/LynkAuth/blob/main/LICENSE)
+[MIT License](https://github.com/Jitaimei-Studio/LynkAuth/blob/main/LICENSE)
 
 ## 联系我们
 

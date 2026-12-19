@@ -5,14 +5,14 @@ build id (date plus the sequence number of the iteration on that day).
 Internal comparisons should use VERSION_ID.
 """
 
-VERSION = "1.0.26121102"
-VERSION_ID = "26121102"
+VERSION = "1.0.26121901"
+VERSION_ID = "26121901"
 
 PRODUCT_NAME = "LynkAuth"
 COMPANY = "Jitaimei Studio"
 COPYRIGHT = "Copyright (c) 2026 Jitaimei Studio"
-PROJECT_URL = "https://github.com/gongzihanyoyo/LynkAuth"
-PROJECT_LABEL = "github.com/gongzihanyoyo/LynkAuth"
+PROJECT_URL = "https://github.com/Jitaimei-Studio/LynkAuth"
+PROJECT_LABEL = "github.com/Jitaimei-Studio/LynkAuth"
 
 __all__ = [
     "VERSION",

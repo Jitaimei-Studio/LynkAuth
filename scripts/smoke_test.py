@@ -2183,7 +2183,7 @@ def main() -> int:
         original_client = update_module.httpx.Client
         update_module.httpx.Client = FakeClient
         try:
-            releases = update_module._fetch("gongzihanyoyo/LynkAuth")
+            releases = update_module._fetch("Jitaimei-Studio/LynkAuth")
         finally:
             update_module.httpx.Client = original_client
         check(releases and releases[0]["tag_name"] == "v1.0.1", "mirror fallback returns releases")

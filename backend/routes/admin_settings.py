@@ -763,7 +763,7 @@ def _sanitize_update(payload: dict[str, Any]) -> dict[str, Any]:
     return {
         "auto": bool(merged.get("auto", True)),
         "channel": merged.get("channel") if merged.get("channel") in ("all", "stable", "none") else "stable",
-        "repo": str(config.cfg()["update"].get("repo") or "gongzihanyoyo/LynkAuth"),
+        "repo": str(config.cfg()["update"].get("repo") or "Jitaimei-Studio/LynkAuth"),
     }
 
 

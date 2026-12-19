@@ -7,12 +7,12 @@
 A self-hosted unified OIDC / OAuth2.0 platform.
 
 
-<a href="https://github.com/gongzihanyoyo/LynkAuth/blob/main/LICENSE"><img src="https://img.shields.io/github/license/gongzihanyoyo/LynkAuth" alt="MIT License" /></a>
-<a href="https://github.com/gongzihanyoyo/LynkAuth/releases"><img src="https://img.shields.io/github/release/gongzihanyoyo/LynkAuth" alt="Latest" /></a>
+<a href="https://github.com/Jitaimei-Studio/LynkAuth/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Jitaimei-Studio/LynkAuth" alt="MIT License" /></a>
+<a href="https://github.com/Jitaimei-Studio/LynkAuth/releases"><img src="https://img.shields.io/github/release/Jitaimei-Studio/LynkAuth" alt="Latest" /></a>
 
 by [**Jitaimei Studio**](https://www.jitaimei.top)
 
-**English** | [简体中文](https://github.com/gongzihanyoyo/LynkAuth/blob/main/README.CN.md)
+**English** | [简体中文](https://github.com/Jitaimei-Studio/LynkAuth/blob/main/README.CN.md)
 
 </div>
 
@@ -77,7 +77,7 @@ services:
 
 ```bash
 # Download the source code
-git clone https://github.com/gongzihanyoyo/LynkAuth
+git clone https://github.com/Jitaimei-Studio/LynkAuth
 
 # (Optional) Create and activate a venv
 python -m venv .venv
@@ -101,7 +101,7 @@ comming soon
 
 ## License
 
-[MIT License](https://github.com/gongzihanyoyo/LynkAuth/blob/main/LICENSE)
+[MIT License](https://github.com/Jitaimei-Studio/LynkAuth/blob/main/LICENSE)
 
 ## Contact Us
 

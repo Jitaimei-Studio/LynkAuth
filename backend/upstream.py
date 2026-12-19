@@ -12,7 +12,7 @@ import httpx
 from . import config, db, netguard, oidc, security
 from .utils import clean_display_name, is_valid_email, normalize_email, now_ts
 
-USER_AGENT = "LynkAuth/0.1 (+https://github.com/gongzihanyoyo/LynkAuth)"
+USER_AGENT = "LynkAuth/0.1 (+https://github.com/Jitaimei-Studio/LynkAuth)"
 
 
 class UpstreamError(RuntimeError):

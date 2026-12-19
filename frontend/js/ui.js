@@ -168,7 +168,7 @@ export function renderFooter(config) {
     ? `<div class="foot-copy">${escapeHtml(brand.footer_text)}</div>`
     : "";
   const powered =
-    '<div class="powered"><a href="https://github.com/gongzihanyoyo/LynkAuth" target="_blank" rel="noopener noreferrer">Powered by LynkAuth</a></div>';
+    '<div class="powered"><a href="https://github.com/Jitaimei-Studio/LynkAuth" target="_blank" rel="noopener noreferrer">Powered by LynkAuth</a></div>';
   containers.forEach((container) => {
     container.innerHTML =
       (links.length ? `<div class="foot-links">${links.join("")}</div>` : "") +

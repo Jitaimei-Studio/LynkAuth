@@ -570,7 +570,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
     "update": {
         "auto": True,
         "channel": "stable",
-        "repo": "gongzihanyoyo/LynkAuth",
+        "repo": "Jitaimei-Studio/LynkAuth",
     },
     "mcp": {
         "enabled": False,
@@ -1166,7 +1166,7 @@ def _normalize(cfg: dict[str, Any]) -> bool:
         setv(update_cfg, "channel", "stable")
     repo = str(update_cfg.get("repo") or "").strip()[:120]
     if not re.match(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$", repo):
-        repo = "gongzihanyoyo/LynkAuth"
+        repo = "Jitaimei-Studio/LynkAuth"
     setv(update_cfg, "repo", repo)
 
     security_cfg = cfg.setdefault("security", {})

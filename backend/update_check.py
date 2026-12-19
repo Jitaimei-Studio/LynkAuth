@@ -127,7 +127,7 @@ def _fetch(repo: str) -> list[dict[str, Any]]:
 
 def check_now() -> dict[str, Any]:
     cfg = config.cfg()["update"]
-    repo = str(cfg.get("repo") or "gongzihanyoyo/LynkAuth")
+    repo = str(cfg.get("repo") or "Jitaimei-Studio/LynkAuth")
     channel = str(cfg.get("channel") or "stable")
     checked_at = now_ts()
     if channel == "none":

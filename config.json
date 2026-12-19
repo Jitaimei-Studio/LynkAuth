@@ -195,7 +195,7 @@
   "update": {
     "auto": true,
     "channel": "stable",
-    "repo": "gongzihanyoyo/LynkAuth"
+    "repo": "Jitaimei-Studio/LynkAuth"
   },
   "mcp": {
     "enabled": false,
