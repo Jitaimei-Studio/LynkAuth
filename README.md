@@ -97,7 +97,7 @@ Then visit <http://127.0.0.1:2501> (Default).
 
 ## Documentations
 
-comming soon
+Visit [Jitaimei Docs](https://docs.jitaimei.top/lynkauth/about-lynkauth)
 
 ## License
 
