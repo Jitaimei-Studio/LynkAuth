@@ -97,7 +97,7 @@ python main.py
 
 ## 文档
 
-Comming Soon
+见 [Jitaimei Docs](https://docs.jitaimei.top/zh-cn/lynkauth/about-lynkauth)。
 
 ## 许可证
 
